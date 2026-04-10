@@ -1,0 +1,26 @@
+{
+  "computadoras": [
+    {
+      "id": "1",
+      "Marca": "HP",
+      "Modelo": "LAPTOP",
+      "precio": "3000 USD",
+      "Estado": "VENDIDO"
+    },
+    {
+      "id": "2",
+      "Marca": "DELL",
+      "Modelo": "ESCRITORIO",
+      "precio": "4000 USD",
+      "Estado": "DISPONIBLE"
+    },
+    {
+      "id": "3",
+      "Marca": "LENOVO",
+      "Modelo": "LAPTOP",
+      "precio": "5000 USD",
+      "Estado": "DISPONIBLE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
